@@ -1,0 +1,10 @@
+import { AllTasks } from "../components/allTasks";
+import type { JSX } from "react";
+
+export function AllTasksPage(): JSX.Element {
+  return (
+    <>
+      <AllTasks />
+    </>
+  );
+}
